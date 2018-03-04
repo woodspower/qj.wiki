@@ -2,3 +2,4 @@
 * guider detector.
 * Resolution exchange.
 * git push auto auth.
+* gdm desktop passwd
