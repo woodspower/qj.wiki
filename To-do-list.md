@@ -4,3 +4,4 @@
 * git push auto auth.
 * gdm desktop passwd
 * geny trail issue
+* LeftArrow, UpLeftArrow accuracy.
