@@ -5,3 +5,4 @@
 * gdm desktop passwd
 * geny trail issue
 * LeftArrow, UpLeftArrow accuracy.
+* high performace capture
